@@ -1,4 +1,4 @@
-# Measuring What Works: Causal Economics in Python
+# Measuring What Works: Economics in Python
 
 Using experiments and causal machine learning to measure the effects of real economic programs and policies, built up from Python, pandas, and scientific computing fundamentals.
 

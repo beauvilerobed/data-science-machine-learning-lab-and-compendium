@@ -66,7 +66,7 @@
     - Conversion Rate Optimization
 
 ## Projects 
-- [Measuring What Works: Causal Economics in Python](projects/causal-economics-python)
+- [Measuring What Works: Economics in Python](projects/causal-economics-python)
 - Predicting Wine Type and Quality With Keras
 - Handwritten Digit Recognition
 - Learning OR Operator
