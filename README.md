@@ -67,6 +67,7 @@
 
 ## Projects 
 - [Measuring What Works: Economics in Python](projects/causal-economics-python)
+- [Site Demand Forecasting](projects/site-demand-forecasting)
 - Predicting Wine Type and Quality With Keras
 - Handwritten Digit Recognition
 - Learning OR Operator
